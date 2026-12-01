@@ -11,4 +11,8 @@ GAME=${GAME:-/home/claude/wf-game/decomp}
 mkdir -p "$GAME/mods" "$GAME/tests"
 ln -sfn "$REPO/source/mods/ExpandedChat" "$GAME/mods/ExpandedChat"
 ln -sf "$REPO/tests/e_chat.gd" "$GAME/tests/e_chat.gd"
-timeout 180 "$GODOT" --path "$GAME" -s res://tests/e_chat.gd 2>&1 | grep -E "PASS|FAIL|RESULT|ExpandedChat|Parse Error" | grep -v "LOBBY_TYPE"
+ln -sf "$REPO/tests/e_select.gd" "$GAME/tests/e_select.gd"
+for T in e_chat e_select; do
+  echo "== $T"
+  timeout 180 "$GODOT" --path "$GAME" -s res://tests/$T.gd 2>&1 | grep -E "PASS|FAIL|RESULT|ExpandedChat|Parse Error" | grep -v "LOBBY_TYPE"
+done
