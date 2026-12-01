@@ -1,0 +1,9 @@
+{
+    "name": "ExpandedChat",
+    "version_number": "1.0.0",
+    "website_url": "https://github.com/faytleingod499/ExpandedChat",
+    "description": "Raises the chat limit from 164 to 300 characters. Players without the mod still see your whole message. No dependencies besides GDWeave. This mod was created with the assistance of AI.",
+    "dependencies": [
+        "NotNet-GDWeave-2.0.14"
+    ]
+}

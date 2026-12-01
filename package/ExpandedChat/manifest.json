@@ -1,0 +1,10 @@
+{
+    "Id": "ExpandedChat",
+    "PackPath": "ExpandedChat.pck",
+    "Metadata": {
+        "Name": "ExpandedChat",
+        "Author": "Fayt",
+        "Version": "1.0.0",
+        "Description": "Raises the chat limit from 164 to 300 characters. Players without the mod still see your whole message. No dependencies besides GDWeave. This mod was created with the assistance of AI."
+    }
+}
